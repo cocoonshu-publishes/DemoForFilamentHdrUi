@@ -1,0 +1,11 @@
+// 默认 Xcode 工程配置（供 iosApp.xcodeproj 引用）
+PRODUCT_BUNDLE_IDENTIFIER = com.kmpabilities.iosApp
+PRODUCT_NAME = iosApp
+IPHONEOS_DEPLOYMENT_TARGET = 15.0
+SWIFT_VERSION = 5.0
+
+// 让 Xcode 能找到 KMP 构建出的 framework
+FRAMEWORK_SEARCH_PATHS = $(inherited) $(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/Frameworks
+
+ENABLE_USER_SCRIPT_SANDBOXING = NO
